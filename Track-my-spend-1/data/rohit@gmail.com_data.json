@@ -1,0 +1,41 @@
+{
+  "transactions": [
+    {
+      "amount": 5.0,
+      "category": "Groceries",
+      "type": "expense",
+      "payment_method": "cash",
+      "date": "2026-01-06",
+      "description": null,
+      "split_with": null
+    },
+    {
+      "amount": 10.0,
+      "category": "Gift",
+      "type": "income",
+      "payment_method": "cash",
+      "date": "2026-01-06",
+      "description": null,
+      "split_with": null
+    }
+  ],
+  "budgets": [],
+  "balance": 5.0,
+  "income_categories": [
+    "Salary",
+    "Freelance",
+    "Investment",
+    "Business",
+    "Gift",
+    "Others"
+  ],
+  "expense_categories": [
+    "Groceries",
+    "Entertainment",
+    "Utilities",
+    "Transport",
+    "Health",
+    "Education",
+    "Others"
+  ]
+}

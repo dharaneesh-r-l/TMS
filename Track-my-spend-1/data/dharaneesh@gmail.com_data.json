@@ -1,0 +1,46 @@
+{
+  "transactions": [
+    {
+      "amount": 2000.0,
+      "category": "Entertainment",
+      "type": "expense",
+      "payment_method": "cash",
+      "date": "2025-06-28",
+      "description": "movie",
+      "split_with": null
+    },
+    {
+      "amount": 100000.0,
+      "category": "Business",
+      "type": "income",
+      "payment_method": "cash",
+      "date": "2025-06-28",
+      "description": "yesterday",
+      "split_with": null
+    }
+  ],
+  "budgets": [
+    {
+      "category": "Entertainment",
+      "limit_amount": 2000.0
+    }
+  ],
+  "balance": 98000.0,
+  "income_categories": [
+    "Salary",
+    "Freelance",
+    "Investment",
+    "Business",
+    "Gift",
+    "Others"
+  ],
+  "expense_categories": [
+    "Groceries",
+    "Entertainment",
+    "Utilities",
+    "Transport",
+    "Health",
+    "Education",
+    "Others"
+  ]
+}

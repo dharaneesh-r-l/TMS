@@ -1,0 +1,74 @@
+{
+  "transactions": [
+    {
+      "amount": 50000.0,
+      "category": "Utilities",
+      "type": "expense",
+      "payment_method": "bank",
+      "date": "2025-05-14",
+      "description": null,
+      "split_with": null
+    },
+    {
+      "amount": 100000.0,
+      "category": "Salary",
+      "type": "income",
+      "payment_method": "bank",
+      "date": "2025-05-08",
+      "description": null,
+      "split_with": null
+    },
+    {
+      "amount": 60000.0,
+      "category": "Entertainment",
+      "type": "expense",
+      "date": "2025-06-27",
+      "description": null,
+      "split_with": null
+    },
+    {
+      "amount": 5000.0,
+      "category": "Education",
+      "type": "expense",
+      "date": "2025-06-27",
+      "description": "ewer",
+      "split_with": null
+    },
+    {
+      "amount": 100000.0,
+      "category": "Salary",
+      "type": "income",
+      "date": "2025-06-27",
+      "description": "todayy",
+      "split_with": null
+    }
+  ],
+  "budgets": [
+    {
+      "category": "Entertainment",
+      "limit_amount": 50000.0
+    },
+    {
+      "category": "Utilities",
+      "limit_amount": 60000.0
+    }
+  ],
+  "balance": 85000.0,
+  "income_categories": [
+    "Salary",
+    "Freelance",
+    "Investment",
+    "Business",
+    "Gift",
+    "Others"
+  ],
+  "expense_categories": [
+    "Groceries",
+    "Entertainment",
+    "Utilities",
+    "Transport",
+    "Health",
+    "Education",
+    "Others"
+  ]
+}
